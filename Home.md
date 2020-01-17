@@ -1,4 +1,4 @@
-**# Welcome to the CNTP wiki!**
+# **Welcome to the CNTP wiki!**
 
 ***
 * Home
