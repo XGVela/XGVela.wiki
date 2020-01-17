@@ -4,7 +4,8 @@
 * Home
   * [CNTP Introduction](https://github.com/CMRInetwork/CNTP/blob/master/CNTP_intro.pdf)
 
-* Interested Partners
+* Partners
+  * [Partners interested in CNTP](https://github.com/CMRInetwork/CNTP/blob/master/partners%20interested%20in%20CNTP.pdf)
 
 * Contact US
 
