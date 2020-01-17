@@ -6,7 +6,9 @@
 
 * Interested Partners
 
-* Contact us
+* Contact US
+
+  * [Contact Information](https://github.com/CMRInetwork/CNTP/wiki/Contact-Information)
 
 * Events
 
