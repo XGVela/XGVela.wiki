@@ -14,3 +14,7 @@ Tingting Zhang (zhangtingtingyj@chinamobile.com)
 Qihui Zhao (zhaoqihui@chinamobile.com)
 
 Xuxia Zhong (zhongxuxia@chinamobile.com)
+
+VMware
+
+Xin Gao (gaoxin@vmware.com)
