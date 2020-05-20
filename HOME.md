@@ -13,6 +13,12 @@
 
 * Events
 
+* How to get involved 
+
+** Standing meetings 
+
+** Mailing list
+
 * Releases
 
 
