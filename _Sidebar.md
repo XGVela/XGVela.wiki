@@ -5,4 +5,7 @@
 * Contact US
   * [Contact Information](https://github.com/CMRInetwork/CNTP/wiki/Contact-Information)
 * Events
+* How to get involved
+** Standing meetings
+** Mailing list
 * Releases
