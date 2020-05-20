@@ -7,18 +7,18 @@
 * Partners
   * [Partners interested in XGVela](https://github.com/XGVela/XGVela/blob/master/Partners%20interested%20%20in%20XGVela.pdf)
 
-* Contact US
+# Contact US
 
-  * [Contact Information](https://github.com/CMRInetwork/CNTP/wiki/Contact-Information)
+## [Contact Information](https://github.com/CMRInetwork/CNTP/wiki/Contact-Information)
 
-* Events
+# Events
 
-* How to get involved 
+# How to get involved 
 
-** Standing meetings 
+## Standing meetings 
 
-** Mailing list
+## Mailing list
 
-* Releases
+# Releases
 
 
