@@ -6,8 +6,8 @@
 ***_Content_***
 
 * [**Home**](https://github.com/XGVela/XGVela/wiki)
-   * [Github: XGVela Proposal](https://github.com/XGVela/XGVela/blob/master/Proposal-XGVela.pdf)
-   * [XGVela Domain](https://xgvela.org/)
+   * [XGVela Proposal](https://github.com/XGVela/XGVela/blob/master/Proposal-XGVela.pdf)
+   * [XGVela Domain (xgvela.org)](https://xgvela.org/)
    * [Partners](https://github.com/XGVela/XGVela/blob/master/Partners%20interested%20%20in%20XGVela.pdf)
 
 * [**Contribute**](https://github.com/XGVela/XGVela/wiki)
