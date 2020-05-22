@@ -27,6 +27,7 @@
    * [Meeting Minutes](https://github.com/XGVela/XGVela/wiki/Meeting-Minutes)
    * Upcoming Events
         * [Virtual LFN Developer & Testing Forum](https://events.linuxfoundation.org/lfn-dev-test-forum/), June 22-25, 2020
+             * Topic Proposals are accepted through June 3rd and can be submitted here: (https://wiki.lfnetworking.org/x/2QwQAg)
    * [Past Events]
 
 * [**Contact Us** (TBD)](https://github.com/XGVela/XGVela/wiki)
