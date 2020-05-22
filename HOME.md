@@ -1,6 +1,26 @@
-# **Welcome to the XGVela wiki!**
+### **Welcome to the XGVela wiki!**
 
 ***
+
+
+***_Content_***
+
+* [Home](https://github.com/XGVela/XGVela/wiki)
+   * [XGVela Introduction](https://github.com/XGVela/XGVela/blob/master/XGVela%20Introduction.pdf)
+* [Contribute](https://github.com/XGVela/XGVela/wiki)
+   * [Mailing List](https://lists.xgvela.org/g/xgvela-tsc)
+   * [Working Groups (TBD)](https://github.com/XGVela/XGVela/wiki)
+   * [Contribution Guidelines (TBD)](https://github.com/XGVela/XGVela/wiki)
+   * [Approval Process](https://github.com/XGVela/XGVela/wiki)
+* [Reference](https://github.com/XGVela/XGVela/wiki)
+   * [TSC Charter (TBD)](https://github.com/XGVela/XGVela/wiki)
+   * [Code of Conduct (TBD, currently follow LF Projects CoC)](https://lfprojects.org/policies)
+   * [Code Contribution License (the Apache License, Version 2.0)](https://www.apache.org/licenses/LICENSE-2.0)
+   * [Documentation License (Creative Commons Attribution 4.0 International License)](http://creativecommons.org/licenses/by/4.0/)
+
+
+
+
 * Home
   * [XGVela Introduction](https://github.com/XGVela/XGVela/blob/master/XGVela%20Introduction.pdf)
 
@@ -21,4 +41,4 @@
 
 # Releases
 
-
+[Meetings](https://github.com/XGVela/XGVela/wiki/XGVela-Meetings)
