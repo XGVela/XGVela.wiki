@@ -17,6 +17,7 @@
       4. Communication channel (slack or wechat-preferred in China)
       5. Drop seed code in repo
       6. Project scope discussion (Priority problem: in which use case/scenario will the PaaS be used? telco core or edge or both)
+   * Meeting bridge: LF can help to set a zoom bridge for XGVela project.
 * ***Next Meeting:***
    * Time: Thursday April 28, 2020 @ 16:00 (UTC+8)
    * Topics: project scope discussion (which is currently the most valuable/practicable use case/scenario)
