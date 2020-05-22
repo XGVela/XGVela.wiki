@@ -1,4 +1,4 @@
-### **Welcome to the XGVela wiki!**
+### **Welcome to the XGVela Project GitHub Wiki!**
 
 ***
 
