@@ -8,8 +8,8 @@
    China Mobile, China Unicom, ZTE, Intel, Redhat, Ericsson, Nokia, Huawei, H3C, VMWare, Datang
 * ***Minutes:***
    * [Regular meeting time selection](https://github.com/XGVela/XGVela/wiki/XGVela-Meetings)
-      1. Global meeting: Every other Friday @ 13:00 UTC (first meeting on June 6)
-      2. Asian friendly meeting: Every other Thursday @ 16:00 Beijing (08:00 UTC) (first meeting on May 28)
+      1. Global meeting: Every other Friday @ 13:00 UTC (first meeting begins on June 6)
+      2. Asian friendly meeting: Every other Thursday @ 16:00 Beijing (08:00 UTC) (first meeting begins on May 28)
    * Tasks remain to be discussed:
       1. Set up tsc (tec charter, vote mechanism)
       2. project lifecycle
