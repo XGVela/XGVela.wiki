@@ -19,6 +19,7 @@
       6. Project scope discussion (Priority problem: in which use case/scenario will the PaaS be used? telco core or edge or both)
    * Meeting bridge: LF can help to set a zoom bridge for XGVela project.
 * ***Next Meeting:***
-   * Time: Thursday April 28, 2020 @ 16:00 (UTC+8)
+   * Time: Thursday May 28, 2020 @ 16:00 (UTC+8)
+   * Zoom bridge: will update later
    * Topics: project scope discussion (which is currently the most valuable/practicable use case/scenario)
    * Make sure that every participants/company gives an introduction about themselves and ideas about XGVela design 
