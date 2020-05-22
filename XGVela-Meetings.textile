@@ -1,4 +1,4 @@
-|*Meeting Type*|*Meeting Details*|*Meeting Minutes*|
+|*Meeting Type*|*Meeting Details*|*Meeting Minutes*         |
 |Kickoff Meeting|Thursday, May 21, 2020 @12:00 UTC||
 |Regular Meeting (Global)| Every other Friday @ 13:00 UTC   
 (first meeting on June 6)
