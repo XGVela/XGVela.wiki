@@ -1,1 +1,2 @@
 **XGVela Documents**
+   * [Technical Charter]
