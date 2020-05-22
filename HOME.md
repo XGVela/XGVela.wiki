@@ -17,7 +17,7 @@
 
 ## Standing meetings 
 
-## Mailing list
+# Mailing list: [XGVela TSC Mailing List](https://lists.xgvela.org/g/xgvela-tsc)
 
 # Releases
 
