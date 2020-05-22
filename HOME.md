@@ -28,6 +28,8 @@
    * [Upcoming Events](https://github.com/XGVela/XGVela/wiki/Upcoming-Events)
    * [Past Events]
 
+* [**Team Action Items/ToDo's**](https://github.com/XGVela/XGVela/wiki/Team-Action-Items-ToDo)
+
 * [**Contact Us** (TBD)](https://github.com/XGVela/XGVela/wiki)
    * [Contact Information](https://github.com/CMRInetwork/CNTP/wiki/Contact-Information)
 
