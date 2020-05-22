@@ -33,4 +33,4 @@
 
 * [**Release**](https://github.com/XGVela/XGVela/wiki)
 
-* **Documents**
+* [**Documents**](https://github.com/XGVela/XGVela/wiki/XGVela-Documents)
