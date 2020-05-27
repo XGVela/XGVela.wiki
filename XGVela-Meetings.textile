@@ -5,4 +5,4 @@
  Zoom bridge: ||
 |Regular Meeting (Asian friendly)| Every other Thursday @ 16:00 Beijing (08:00 UTC)
 (first meeting begins on May 28)
-Zoom bridge:https://zoom.us/j/96232556498||
+Zoom bridge:"https://zoom.us/j/96232556498"||
