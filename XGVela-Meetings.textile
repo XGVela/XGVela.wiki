@@ -1,8 +1,8 @@
 |*Meeting Type*|*Meeting Details*|*Meeting Minutes*         |
-|Kickoff Meeting|Thursday, May 21, 2020 @12:00 UTC||
+|Kickoff Meeting|Thursday, May 21, 2020 @12:00 UTC|"Minutes":https://github.com/XGVela/XGVela/wiki/Meeting-Minutes|
 |Regular Meeting (Global)| Every other Friday @ 13:00 UTC   
 (first meeting begins on June 6)
- Zoom bridge: ||
+ Zoom bridge: |"Minutes":https://github.com/XGVela/XGVela/wiki/Meeting-Minutes|
 |Regular Meeting (Asian friendly)| Every other Thursday @ 16:00 Beijing (08:00 UTC)
 (first meeting begins on May 28)
-Zoom bridge: "https://zoom.us/j/96232556498":https://zoom.us/j/96232556498||
+Zoom bridge: "https://zoom.us/j/96232556498":https://zoom.us/j/96232556498|"Minutes":https://github.com/XGVela/XGVela/wiki/Meeting-Minutes|
