@@ -5,4 +5,4 @@
  Zoom bridge: |"Minutes":https://github.com/XGVela/XGVela/wiki/Meeting-Minutes|
 |Regular Meeting (Asian friendly)| Every other Thursday @ 16:00 Beijing (08:00 UTC)
 (first meeting begins on May 28)
-Zoom bridge: "https://zoom.us/j/96232556498":https://zoom.us/j/96232556498|"Minutes":https://github.com/XGVela/XGVela/wiki/Meeting-Minutes|
+Zoom bridge: "https://zoom.us/j/92641388798":https://zoom.us/j/92641388798|"Minutes":https://github.com/XGVela/XGVela/wiki/Meeting-Minutes|
