@@ -6,7 +6,7 @@ _**May 21, 2020, 12:00~13:00 (UTC)**_
    ii. Participants introduction
    iii. project scope discussion
 * **_Scope Discussion:_**
-   *  Under what scenario will the PaaS be used (Scenario description, role of PaaS, abilities can offload onto platform)
+   *  Propose: under what scenario will the PaaS be used (Scenario description, role of PaaS, abilities can offload onto platform)
        - telco network
        - edge cloud applications
        - telco specific operation and maintenance
