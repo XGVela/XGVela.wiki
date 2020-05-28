@@ -5,5 +5,16 @@ _**May 21, 2020, 12:00~13:00 (UTC)**_
    i. Last meeting recap
    ii. Participants introduction
    iii. project scope discussion
-* **_Participants:_**
-* **_Minutes:_**
+* **_Scope Discussion:_**
+   * Under what scenario will the PaaS be used (Scenario description, role of PaaS, abilities can offload onto platform)
+       - telco network
+       - edge cloud applications
+       - telco specific operation and maintenance
+       - ...... (other hotspot, operators' focus point, priority level)
+   * General technical scope discussion
+       - Architecture plot discussion
+       - Will different scenario has different requirements on PaaS platform? What's the difference? (PaaS components excepted)
+   * Under this scope, how to organize the community?
+       - TSC
+
+
