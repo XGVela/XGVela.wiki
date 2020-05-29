@@ -6,6 +6,8 @@ _**May 21, 2020, 12:00~13:00 (UTC)**_
    ii. Participants introduction
    iii. project scope discussion
 * **_Scope Discussion:_**
+   - China Mobile, Intel, Ericsson
+* **_Scope Discussion:_**
    *  Propose: under what scenario will the PaaS be used (Scenario description, role of PaaS, abilities can offload onto platform)
        - telco network
        - edge cloud applications
@@ -18,5 +20,6 @@ _**May 21, 2020, 12:00~13:00 (UTC)**_
        - TSC
 * **_Minutes:_**
     - Project scope: PaaS of XGVela will focus on telco specific PaaS features and be complementary of existing PaaS.
-    - MEC ability abstracted from telco network, such as LBS, UE identity, BW management, RNIS, etc., is currently a good starting point. 
+    - MEC ability abstracted from telco network, such as LBS, UE identity, BW management, RNIS, etc., is currently a good starting point.
+    - It will take more time to extract common components out of telco network functions as PaaS component functions.
     - Members suggest that as community just starts, it is better to use only one time slot every week so that all people can talk together.
