@@ -20,6 +20,7 @@ _**May 21, 2020, 12:00~13:00 (UTC)**_
        - TSC
 * **_Minutes:_**
     - Project scope: PaaS of XGVela will focus on telco specific PaaS features and be complementary of existing PaaS.
-    - MEC ability abstracted from telco network, such as LBS, UE identity, BW management, RNIS, etc., is currently a good starting point.
+    - From Intel： MEC ability abstracted from telco network, such as LBS, UE identity, BW management, RNIS, etc., is currently a good starting point.
     - It will take more time to extract common components out of telco network functions as PaaS component functions.
     - Members suggest that as community just starts, it is better to use only one time slot every week so that all people can talk together.
+    - From China Unicom： Considering practical use of PaaS platform, it would be easier if we start from edge, which is mainly about UPF and MEC. 5G private network, which is light-weight 5GC and contains different functions in different industries, could be another breakthrough point.
