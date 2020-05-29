@@ -19,4 +19,4 @@ _**May 21, 2020, 12:00~13:00 (UTC)**_
 * **_Minutes:_**
     - Project scope: PaaS of XGVela will focus on telco specific PaaS features and be complementary of existing PaaS.
     - MEC ability abstracted from telco network, such as LBS, UE identity, BW management, RNIS, etc., is currently a good starting point. 
-
+    - Members suggest that as community just starts, it is better to use only one time slot every week so that all people can talk together.
