@@ -6,6 +6,7 @@
 ***_Content_***
 
 * [**Home**](https://github.com/XGVela/XGVela/wiki)
+   * [LF Networking Antitrust Policy Notice](https://r.lfnetworking.org/Antitrust%20Slide.pdf)
    * [XGVela Proposal](https://github.com/XGVela/XGVela/blob/master/Proposal-XGVela.pdf)
    * [XGVela Domain (xgvela.org)](https://xgvela.org/)
    * [Partners](https://github.com/XGVela/XGVela/blob/master/Partners%20interested%20%20in%20XGVela.pdf)
