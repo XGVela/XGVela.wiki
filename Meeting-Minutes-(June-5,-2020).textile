@@ -1,8 +1,10 @@
 *_June 5, 2020, 13:00~14:00 (UTC)_*
 * *_Topic:_* Project Scope Discussion (II)
 * *_Agenda:_* Open discussion about project scope, sub topics will cover:
-   1)  Analysis about PaaS possible users and use cases
-   2)  What is the industry and community doing around telco cloud native and telco PaaS (could start from telco core network, edge computing and vertical industry)
-   3)  Around telco cloud native and telco PaaS: what are the possible use cases? what kind of ability/PaaS functions have been used? which part lacks industrial standards, reference implementation, and can be achieved within XGVela? what is the most valuable word need to be done?
-    4)  Advice on XGVela project and architecture, e.g. is the architecture complete? which part in the architecture is the proper breakthrough point? how to go deeper? shall we consider telco CaaS related contents?
-    5)  Is there any open source project or standardization organization whose work highly related to XGVela?
+   1)  Linux Foundation Anti-Trust Policy: https://r.lfnetworking.org/Antitrust%20Slide.pdf
+   2)  Analysis about PaaS possible users and use cases
+   3)  What is the industry and community doing around telco cloud native and telco PaaS (could start from telco core network, edge computing and vertical industry)
+   4)  Around telco cloud native and telco PaaS: what are the possible use cases? what kind of ability/PaaS functions have been used? which part lacks industrial standards, reference implementation, and can be achieved within XGVela? what is the most valuable word need to be done?
+   5)  Advice on XGVela project and architecture, e.g. is the architecture complete? which part in the architecture is the proper breakthrough point? how to go deeper? shall we consider telco CaaS related contents?
+   6)  Is there any open source project or standardization organization whose work highly related to XGVela?
+   7)  Is seed code available?
