@@ -4,7 +4,7 @@ _**Topic:**_ Project Scope Discussion (III)
 **_Agenda:_**
 * Technical Steering Committee - proposal: lead person from each company take a TSC seat, then the TSC elects a Chair. 
 
-TSC Nominations:
+[TSC Nominations via Zoom Chat 06_12_2020](https://github.com/XGVela/XGVela/blob/master/XGVela%20TSC%20Nominations%20vis%20Zoom%20Chat%2006_12_2020.txt)
     * Wang Changjin，ZTE
     * Qihui Zhao, CMCC
     * Gergely Csatari, Nokia
