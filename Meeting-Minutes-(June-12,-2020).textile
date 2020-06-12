@@ -4,8 +4,8 @@ _**Topic:**_ Project Scope Discussion (III)
 **_Agenda:_**
 * Technical Steering Committee - proposal: lead person from each company take a TSC seat, then the TSC elects a Chair. 
 
-[TSC Nominations via Zoom Chat 06_12_2020](https://github.com/XGVela/XGVela/blob/master/XGVela%20TSC%20Nominations%20vis%20Zoom%20Chat%2006_12_2020.txt)
-    * Wang Changjin，ZTE
+"TSC Nominations via Zoom Chat 06_12_2020:":https://github.com/XGVela/XGVela/blob/master/XGVela%20TSC%20Nominations%20vis%20Zoom%20Chat%2006_12_2020.txt
+ * Wang Changjin，ZTE
     * Qihui Zhao, CMCC
     * Gergely Csatari, Nokia
     * Huifeng Le, Intel
@@ -15,6 +15,6 @@ _**Topic:**_ Project Scope Discussion (III)
 
 
 * Project Logo- proposal introduced on 06/12. Preso will be sent on Monday 06/15
-* Website:
+* Website "xgvela.org":http//xgvela.org
      * (http//:xgvela.org) – send content, pages, etc. to Louis.
 * Seed code
