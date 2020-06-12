@@ -5,16 +5,15 @@ _**Topic:**_ Project Scope Discussion (III)
 * Technical Steering Committee - proposal: lead person from each company take a TSC seat, then the TSC elects a Chair. 
 
 "TSC Nominations via Zoom Chat 06_12_2020:":https://github.com/XGVela/XGVela/blob/master/XGVela%20TSC%20Nominations%20vis%20Zoom%20Chat%2006_12_2020.txt
- * Wang Changjin，ZTE
-    * Qihui Zhao, CMCC
-    * Gergely Csatari, Nokia
-    * Huifeng Le, Intel
-    * Anders Fagerlind, Ericsson
-    * Huafeng He, Huawei
-    * Xiaohua Zhang, Wind River
+* Wang Changjin，ZTE
+* Qihui Zhao, CMCC
+* Gergely Csatari, Nokia
+* Huifeng Le, Intel
+* Anders Fagerlind, Ericsson
+* Huafeng He, Huawei
+* Xiaohua Zhang, Wind River
 
 
 * Project Logo- proposal introduced on 06/12. Preso will be sent on Monday 06/15
-* Website "xgvela.org":http//xgvela.org
-     * (http//:xgvela.org) – send content, pages, etc. to Louis.
+* xgvela.org dev - send content, pages, graphics, etc. to Louis for inclusion.
 * Seed code
