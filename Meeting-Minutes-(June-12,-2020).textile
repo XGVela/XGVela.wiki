@@ -1,4 +1,6 @@
 _**June 5, 2020, 13:00~14:00 (UTC)**_
 
 _**Topic:**_ Project Scope Discussion (III)
-**_Agenda:_**TBD
+**_Agenda:_**
+* Technical Steering Committee
+* 
