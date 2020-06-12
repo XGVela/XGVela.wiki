@@ -2,7 +2,10 @@ _**June 12, 2020, 13:00~14:00 (UTC)**_
 
 _**Topic:**_ Project Scope Discussion (III)
 **_Agenda:_**
-* Technical Steering Committee
+* Technical Steering Committee - a proposal: lead person from each company take a TSC seat, then the TSC elects a Chair. Wang Changjin，ZTE
+Qihui Zhao, CMCC
+
+
 * Project Logo
 * Website:
      * (http//:xgvela.org) – send content, pages, etc. to Louis. 
