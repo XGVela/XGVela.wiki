@@ -13,7 +13,22 @@ _**Topic:**_ Project Scope Discussion (III)
 * Huafeng He, Huawei
 * Xiaohua Zhang, Wind River
 
-
 * Project Logo- proposal introduced on 06/12. Preso will be sent on Monday 06/15
 * xgvela.org dev - send content, pages, graphics, etc. to Louis for inclusion.
 * Seed code
+
+Scope discussion based on: "https://github.com/XGVela/XGVela/blob/master/xgvela-20200612.pdf":https://github.com/XGVela/XGVela/blob/master/xgvela-20200612.pdf
+* Gergely from Nokia: 
+1) About overall scope: only telco platform(general+telco+management) should be included in XGVela
+2) XGVela should run on CNCF-version K8S & CNTT-verified K8S cluster; IaaS should keep consist with CNTT/CNCF
+3) "CNTT RA 2 for IaaS reference":https://github.com/cntt-n/CNTT/blob/master/doc/ref_arch/kubernetes/chapters/chapter01.md
+* Xiaohua from WindRiver:
+1) About overall scope: only telco platform, what components should be included into the general platform, integrate telco platform and how to provide service to users (interface)
+2) About IaaS, XGVela can choose certain version with certain features but keep consist with CNTT/CNCF
+* Shane from Intel：
+1) telco platform should support any kind of infrastructure layer (container based, k8s, openshift, and other products)
+* Ericsson:
+1) support on XGVela using CNTT IaaS
+
+A more clear TSC decision making approach should be discussed (e.g. voting method).
+TSC seat are still open (one for each participating company).
