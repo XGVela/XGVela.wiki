@@ -12,3 +12,8 @@ _**Agenda:**_
 2020 June Virtual LFN Developer & Testing Forum :https://wiki.lfnetworking.org/pages/viewpage.action?pageId=34604523
 
 PaaS with XGVela: https://teamup.com/ksgw6qzqcmg9zbzsfq/events/730338807
+
+AP after today's meeting:
+1. Discuss about CNTT as reference through email;
+2. Create a doc for telco PaaS definition;
+3. Create a doc for possible scenario collection.
