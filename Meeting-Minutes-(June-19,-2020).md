@@ -8,3 +8,5 @@ _**Agenda:**_
 > * Intel share telco paas scope
 > 
 >  should we initiate a document to define telco PaaS & PaaS management scope for future reference? (Volunteers needed)
+
+"2020 June Virtual LFN Developer & Testing Forum":https://wiki.lfnetworking.org/pages/viewpage.action?pageId=34604523
