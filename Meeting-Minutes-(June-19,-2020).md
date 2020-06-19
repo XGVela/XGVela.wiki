@@ -6,4 +6,4 @@ _**Agenda:**_
 > Telco PaaS definition (45~50min)
 > * RedHat share telco paas scope
 > * Intel share telco paas scope (ICN as PaaS frame)
-> * propose: a document to define telco PaaS for future reference
+> * propose: initiate a document to define telco PaaS for future reference?
