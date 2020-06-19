@@ -2,3 +2,4 @@
 * [May 28, 2020](https://github.com/XGVela/XGVela/wiki/Meeting-Minutes-(May-28,-2020))
 * [June 5, 2020](https://github.com/XGVela/XGVela/wiki/Meeting-Minutes-(June-5,-2020))
 * [June 12, 2020](https://github.com/XGVela/XGVela/wiki/Meeting-Minutes-(June-12,-2020))
+* [June 19, 2020](https://github.com/XGVela/XGVela/wiki/Meeting-Minutes-(June-19,-2020))
