@@ -7,4 +7,4 @@ _**Agenda:**_
 > * RedHat share telco paas scope
 > * Intel share telco paas scope
 > 
->  propose: initiate a document to define telco PaaS & PaaS management for future reference?
+>  should we initiate a document to define telco PaaS & PaaS management for future reference?
