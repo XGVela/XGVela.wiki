@@ -1,7 +1,7 @@
 _*June 12, 2020, 13:00~14:00 (UTC)*_
 
 _**Agenda:**_
-> Clarify relationship between XGVela & CNTT RA2, XGVela & other Kubernetes platform (15~20min)
+> Discuss relationship between XGVela & CNTT RA2, XGVela & other Kubernetes platform, and future collaboration (15~20min)
 > 
 > Telco PaaS definition (40~45min)
 > * RedHat share telco paas scope
