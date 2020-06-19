@@ -9,4 +9,6 @@ _**Agenda:**_
 > 
 >  should we initiate a document to define telco PaaS & PaaS management scope for future reference? (Volunteers needed)
 
-"2020 June Virtual LFN Developer & Testing Forum":https://wiki.lfnetworking.org/pages/viewpage.action?pageId=34604523
+"2020 June Virtual LFN Developer & Testing Forum": https://wiki.lfnetworking.org/pages/viewpage.action?pageId=34604523
+
+"PaaS with XGVela": https://teamup.com/ksgw6qzqcmg9zbzsfq/events/730338807
