@@ -10,5 +10,7 @@ _**Agenda:**_
 > XGVela telco PaaS definition & use case doc
 
 AP after this meeting:
+
 Logo vote
-Evaluate matching point between CNTT RA2, XGVela & ICN
+
+Evaluate matching point between CNTT RA2, XGVela & ICN (Gergely, Xiahua, Huifeng, Qihui)
