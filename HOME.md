@@ -22,7 +22,6 @@
    * [Code of Conduct (TBD, currently follow LF Projects CoC)](https://lfprojects.org/policies)
    * [Code Contribution License (the Apache License, Version 2.0)](https://www.apache.org/licenses/LICENSE-2.0)
    * [Documentation License (Creative Commons Attribution 4.0 International License)](http://creativecommons.org/licenses/by/4.0/)
-   * [TSC Chair Nominations and Vote  -  UNDER CONSTRUCTION](https://github.com/XGVela/XGVela/wiki/TSC-Chair-Nominations-and-Vote---UNDER-CONSTRUCTION)
 
 * [**Logistics**](https://github.com/XGVela/XGVela/wiki)
    * [Meetings](https://github.com/XGVela/XGVela/wiki/XGVela-Meetings)
