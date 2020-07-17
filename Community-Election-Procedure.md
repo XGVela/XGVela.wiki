@@ -30,13 +30,13 @@ The TSC will approve an election schedule by the end of May of each election yea
     * 15 members. 
 * Cap per organization:
     * Initially each organization can have a maximum of 1 TSC reps. This will eventually move to 2 TSC reps for each organization as the project grows. (If an organization has more than 1 (initially) or 2 (eventually) TSC members elected or another TSC member joins the organization when it already had maximum TSC members, the organization will need to decide who "stands down" so that it can meet the cap requirement).  
-* Eligibility (for nomination/voting): All "active contributors" to OPNFV are eligible for running and voting.
-Active contributors are determined based on contributions to Git, Gerrit, Jira, and Confluence
-Require 20 contributions in total over a 12-month period, counting any of patches merged, reviews made, Wiki page edits, and JIRA activities
-PTLs have an input on the "active contributor list" (with a view that this step primarily targets at making sure qualified people that haven't been identified via the metric get added to the list)
+* Eligibility (for nomination/voting): All "active contributors" to XGVela are eligible for running and voting.
+    * Active contributors are determined based on contributions to Git, Gerrit, Jira, and Confluence (Placeholder)
+         * Require 20 contributions in total over a 12-month period, counting any of patches merged, reviews made, Wiki page edits, and JIRA activities (Placeholder)
+    * PTLs have an input on the "active contributor list" (with a view that this step primarily targets at making sure qualified people that haven't been identified via the metric get added to the list) - (Placeholder)
 PTL Input Request to Active Contributor List
-Voting Process:
-Condorcet method (see https://en.wikipedia.org/wiki/Condorcet_method) 
+* Voting Process:
+* Condorcet method (see https://en.wikipedia.org/wiki/Condorcet_method) 
 Special cases
 Case 1: the number of TSC nominations is equal to the the size of the TSC
 The nominees become TSC members, no election necessary.
