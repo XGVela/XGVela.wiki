@@ -3,6 +3,10 @@ XGVela community elections are executed in a transparent and fair manner in acco
 
 The initial TSC will be made up of one (1) member from each participating company as agreed by the founding members.
 
+**Code of Conduct-**
+
+Per Section 4.b of the [Project Technical Charter](https://github.com/XGVela/XGVela/blob/master/XGVela%20Project%20Technical%20Charter%20Final%204-20-2020.pdf), the TSC may adopt a code of conduct (“CoC”) for the Project. Contributors to the Project will comply with the CoC or, in the event that a Project-specific CoC has not been approved, the LF Projects Code of Conduct listed at https://lfprojects.org/policies/ will be in effect.
+
 **Election schedule**
 
 The TSC will approve a schedule for elections that includes the following milestones:
