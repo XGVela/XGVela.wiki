@@ -18,7 +18,7 @@ The initial TSC will be made up of one (1) member from each participating compan
 |Wang Changjin|ZTE|
 |Xiaohua Zhang|Wind River|
 
-**TSC Nominations and Sign-up**- [Proposal - Additional TSC members (1 per participating company not already represented) may be nominted or sign-up for TSC mebership through July 31, 2020]
+**TSC Nominations and Sign-up**- [Proposal - Additional TSC members (1 per participating company not already represented) may be nominated or sign-up for TSC membership with approval from existing TSC]
 
 **TSC Chair and Elections**
 
