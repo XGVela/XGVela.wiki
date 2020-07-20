@@ -1,6 +1,6 @@
 **Team Action Items/ToDo List:**
 * Establish TSC and TSC Chair
-    * Vote mechanism
+    * See
 * Project Logo
 * Websites:
     * (http//:xgvela.org) - add detailed content
