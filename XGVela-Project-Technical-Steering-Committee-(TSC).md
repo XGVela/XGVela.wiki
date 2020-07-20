@@ -27,5 +27,6 @@ A TSC chairperson shall be elected. Nominations for TSC chair will be faciliated
 TSC Chairperson Nominations (Open through July 31/2020):
 |Name|Company|
 |:------|:------|
+|enter nominee name here|enter nominee company here|
 
 
