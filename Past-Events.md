@@ -1,4 +1,4 @@
-**Upcoming Events**
+**Past Events**
 
 * [Virtual LFN Developer & Testing Forum](https://events.linuxfoundation.org/lfn-dev-test-forum/), June 22-25, 2020.
 
