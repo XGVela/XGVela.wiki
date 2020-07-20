@@ -1,4 +1,3 @@
-### XGVela Community Election Process
 XGVela community elections are executed in a transparent and fair manner in accordance with the [Project Technical Charter](https://github.com/XGVela/XGVela/blob/master/XGVela%20Project%20Technical%20Charter%20Final%204-20-2020.pdf).
 
 The initial TSC will be made up of one (1) member from each participating company as agreed by the founding members.
