@@ -18,7 +18,7 @@
    * [Approval Process](https://github.com/XGVela/XGVela/wiki)
 
 * **Goverence**
-   * [Mailing List](https://lists.xgvela.org/g/xgvela-tsc)
+   * [XGVela Project Technical Steering Committee (TSC)](https://github.com/XGVela/XGVela/wiki/XGVela-Project-Technical-Steering-Committee-(TSC))
 
 * [**Reference**](https://github.com/XGVela/XGVela/wiki)
    * [TSC Charter (TBD)](https://github.com/XGVela/XGVela/wiki)
