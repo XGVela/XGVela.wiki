@@ -17,6 +17,9 @@
    * [Contribution Guidelines (TBD)](https://github.com/XGVela/XGVela/wiki)
    * [Approval Process](https://github.com/XGVela/XGVela/wiki)
 
+* **Goverence**
+   * [Mailing List](https://lists.xgvela.org/g/xgvela-tsc)
+
 * [**Reference**](https://github.com/XGVela/XGVela/wiki)
    * [TSC Charter (TBD)](https://github.com/XGVela/XGVela/wiki)
    * [Code of Conduct (TBD, currently follow LF Projects CoC)](https://lfprojects.org/policies)
