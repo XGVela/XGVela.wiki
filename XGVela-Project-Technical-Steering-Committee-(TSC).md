@@ -20,7 +20,7 @@ The initial TSC will be made up of one (1) member from each participating compan
 
 **TSC Nominations and Sign-up**- [Proposal - Additional TSC members (1 per participating company not already represented) may be nominated or sign-up for TSC membership with approval from existing TSC]
 
-**TSC Chair and Elections**
+**TSC Chair and Elections (PROPOSAL)**
 
 A TSC chairperson shall be elected. Nominations for TSC chair will be faciliated using the Project's GitHub WiKi (this page). Election for TSC Chair shall be faciliated using [Condorcet Internet Voting Service](https://civs.cs.cornell.edu/)
 
