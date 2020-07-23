@@ -6,4 +6,4 @@
 * [July 3, 2020](https://github.com/XGVela/XGVela/wiki/Meeting-Minutes-(July-3,-2020))
 * [July 10, 2020](https://github.com/XGVela/XGVela/wiki/Meeting-Minutes-(July-10,-2020))
 * [July 17, 2020](https://github.com/XGVela/XGVela/wiki/July-17,-2020)
-* [July 24, 2020](https://github.com/XGVela/XGVela/wiki/July-23,-2020)
+* [July 24, 2020](https://github.com/XGVela/XGVela/wiki/July-24,-2020)
