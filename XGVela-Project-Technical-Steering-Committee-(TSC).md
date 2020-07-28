@@ -17,6 +17,7 @@ The initial TSC will be made up of one (1) member from each participating compan
 |Qihui Zhao|China Mobile|
 |Wang Changjin|ZTE|
 |Xiaohua Zhang|Wind River|
+|Azhar Sayeed|RedHat|
 
 **TSC Nominations and Sign-up**- [Proposal - Additional TSC members (1 per participating company not already represented) may be nominated or sign-up for TSC membership with approval from existing TSC]
 
