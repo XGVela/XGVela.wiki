@@ -1,3 +1,4 @@
 This Page contains minutes for TSC meeting.
 
-[August 4, 2020](https://github.com/XGVela/XGVela/wiki/TSC-meeting---August-4,-2020)
+* [August 4, 2020](https://github.com/XGVela/XGVela/wiki/TSC-meeting---August-4,-2020)
+* [August 11, 2020](https://github.com/XGVela/XGVela/wiki/August-11,-2020)
