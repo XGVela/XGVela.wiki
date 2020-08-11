@@ -8,4 +8,4 @@
 * [July 17, 2020](https://github.com/XGVela/XGVela/wiki/July-17,-2020)
 * [July 24, 2020](https://github.com/XGVela/XGVela/wiki/July-24,-2020)
 * [August 6, 2020](https://github.com/XGVela/XGVela/wiki/August-6-2020)
-* [August 11, 2020 TSC Meeting](https://github.com/XGVela/XGVela/wiki/August-11,-2020)
+* [August 11, 2020 TSC Meeting](https://github.com/XGVela/XGVela/wiki/August-11,-2020-TSC-Meeting)
