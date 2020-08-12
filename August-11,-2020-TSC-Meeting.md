@@ -21,7 +21,7 @@
 
 4. tracing and logging with standard message/format/etc?
 
-5. **[Azhar]:** volunteer to share a few slides help to clarify architecture and scope of paas/telco paas
+5. **[Azhar]:** volunteer to share a few slides help to clarify architecture and scope of paas/telco paas on next tsc meeting
 
 6. responsibility domain, e.g. service mesh belongs to upper layer applications/NFs (app vendor) or lower layer paas layer (platform vendor)
 
