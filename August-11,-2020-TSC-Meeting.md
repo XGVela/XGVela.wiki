@@ -31,10 +31,14 @@
 
 # Roadmap:
 >
->1. Software architecture of xgvela (including paas/telco paas/general paas definition)
+> 1. Software architecture of xgvela (including paas/telco paas/general paas definition)
 >
 > 2. Detail discussion & implementation
 >
->> 2.1 service mesh
+>> 2.1 boundaries between ONAP and MTCIL and xgvela scope
 >>
->> 2.2 library
+>> 2.2 service mesh
+>>
+>> 2.3 library
+>>
+>> 2.4 micro-service management 
