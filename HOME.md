@@ -28,7 +28,7 @@
 
 * **Logistics**
    * [Meetings](https://github.com/XGVela/XGVela/wiki/XGVela-Meetings)
-   * [Meeting Minutes](https://github.com/XGVela/XGVela/wiki/Meeting-Minutes)
+   * [Regular Meeting Minutes](https://github.com/XGVela/XGVela/wiki/Meeting-Minutes)
    * [TSC Meeting](https://github.com/XGVela/XGVela/wiki/TSC-meeting)
    * Upcoming Events
    * [Past Events](https://github.com/XGVela/XGVela/wiki/Upcoming-Events)
