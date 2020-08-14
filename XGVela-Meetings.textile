@@ -4,4 +4,8 @@
 (first meeting begins on June 6)
  Zoom bridge:
 "https://zoom.us/j/95137785359":https://zoom.us/j/95137785359 |"Minutes":https://github.com/XGVela/XGVela/wiki/Meeting-Minutes|
+|TSC Meeting
+(Open to public but only for technical topics)| Every Tuesday @ 13:00 UTC
+Zoom bridge:
+"https://zoom.us/j/95282670859":https://zoom.us/j/95282670859 |"Minutes":https://github.com/XGVela/XGVela/wiki/TSC-meeting|
 
