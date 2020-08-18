@@ -1,0 +1,1 @@
+* Rakuten may be interested to join XGVela and is requesting an introduction call. When and who?
