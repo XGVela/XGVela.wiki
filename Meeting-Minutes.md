@@ -9,3 +9,4 @@
 * [July 24, 2020](https://github.com/XGVela/XGVela/wiki/July-24,-2020)
 * [August 6, 2020](https://github.com/XGVela/XGVela/wiki/August-6-2020)
 * [August 14, 2020](https://github.com/XGVela/XGVela/wiki/August-14,-2020)
+* [August 21, 2020](https://github.com/XGVela/XGVela/wiki/August-21,-2020)
