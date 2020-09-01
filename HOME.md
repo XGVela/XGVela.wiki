@@ -10,6 +10,7 @@
    * [XGVela Proposal](https://github.com/XGVela/XGVela/blob/master/Proposal-XGVela.pdf)
    * [XGVela Domain (xgvela.org)](https://xgvela.org/)
    * [Partners](https://github.com/XGVela/XGVela/blob/master/Partners%20interested%20%20in%20XGVela.pdf)
+   * [Slack](https://xgvela.slack.com)
 
 * **Contribute**
    * [Mailing List](https://lists.xgvela.org/g/xgvela-tsc)
