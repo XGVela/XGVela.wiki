@@ -4,3 +4,4 @@ Agenda:
 * [Open Networking & Edge Summit (ONES)](https://events.linuxfoundation.org/open-networking-edge-summit-north-america/), September 28-30. Virual Event.
     * [Register](https://events.linuxfoundation.org/open-networking-edge-summit-north-america/register/)
     * The XGVela community is invited to [submit Topic Proposal(s)](https://wiki.lfnetworking.org/display/LN/2020+ONES%3ANA+Unconference+Topic+Proposals)
+* Changes to Zoom- On 9/27, Zoom is going to enforce all accounts to have either a passcode or a waiting room. Starting 09/09 all XGVela Zoom meeting will require a passcode. We will do our best to make this as transparent as possible.
