@@ -1,3 +1,5 @@
+![](https://github.com/XGVela/XGVela/blob/master/doc/XGVela.JPG)
+
 ### **Welcome to the XGVela Project GitHub Wiki!**
 
 ***
