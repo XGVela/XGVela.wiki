@@ -34,5 +34,6 @@ TSC Chairperson Nominations:
 |Name|Company|
 |:------|:------|
 |enter nominee name here|enter nominee company here|
+|Qihui Zhao|China Mobile|
 
 
