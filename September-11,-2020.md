@@ -11,4 +11,4 @@ Agenda:
 
    * [Online document: XGVela architecture outline](https://docs.google.com/document/d/15_JnwoSxl0-MAy3u_y6WSvyFVkrNCnuqJ0kWkK7Z6bk/edit)
 
-3. MTCIL Demo (30 minutes)
+3. MTCIL Demo
