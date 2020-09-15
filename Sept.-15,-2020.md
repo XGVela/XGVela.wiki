@@ -2,4 +2,6 @@ Agenda:
 
 * MTCIL Demo
 
-* Architecture Review (Diagram)
+* Architecture Review 
+   * Diagram
+   * Contributor
