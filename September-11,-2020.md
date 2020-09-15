@@ -12,3 +12,7 @@ Agenda:
    * [Online document: XGVela architecture outline](https://docs.google.com/document/d/15_JnwoSxl0-MAy3u_y6WSvyFVkrNCnuqJ0kWkK7Z6bk/edit)
 
 3. MTCIL Demo by Mavenir (Rescheduled to next Tuesday)
+
+[Meeting Recording](https://zoom.us/rec/share/DcoT-_n-zsuUNHqzWe6MsY7yhEn953U9DGspDCYeG2mayyDnsm9VMUDbyQmTyh9m.0-yILXo6x6wabmH3?startTime=1599829439000)
+
+[Chat File](https://zoom.us/rec/sdownload/yLQrYamC8Rnw65WrJ6c5TB2x3CyYwHQHaPbM5-FbgQMUlADOTZnqXZZYfluEMiWvDG5L0bNo-25RQv3R.JsrSpStpt350YNCh)
