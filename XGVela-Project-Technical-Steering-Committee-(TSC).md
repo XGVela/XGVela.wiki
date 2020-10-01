@@ -35,5 +35,6 @@ TSC Chairperson Nominations:
 |:------|:------|
 |enter nominee name here|enter nominee company here|
 |Qihui Zhao|China Mobile|
+|Sandeep Karkala|Mavenir|
 
 
