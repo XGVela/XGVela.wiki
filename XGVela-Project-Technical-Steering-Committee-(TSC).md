@@ -26,14 +26,18 @@ The initial TSC will be made up of one (1) member from each participating compan
 
 **TSC Nominations and Sign-up**- [Proposal - Additional TSC members (1 per participating company not already represented) may be nominated or sign-up for TSC membership with approval from existing TSC]
 
-**TSC Chair and Elections (PROPOSAL)**
+**TSC Chair and Elections**
 
-A TSC chairperson shall be elected. Nominations for TSC chair will be faciliated using the Project's GitHub WiKi (this page). Election for TSC Chair shall be faciliated using [Condorcet Internet Voting Service](https://civs.cs.cornell.edu/)
+A TSC chairperson shall be elected. Nominations for TSC chair will be faciliated using the Project's GitHub WiKi (this page). Election for TSC Chair shall be faciliated using [Condorcet Internet Voting Service](https://civs.cs.cornell.edu/).
 
-TSC Chairperson Nominations:
+The following dates have been established:
+
+* TSC chair nominations end on 10/09/2020
+* TSC chair election starts on 10/12/2020 and ends on 10/23/2020 using [Condorcet Internet Voting Service](https://civs.cs.cornell.edu/)
+
+**TSC Chairperson Nominations:**
 |Name|Company|
 |:------|:------|
-|enter nominee name here|enter nominee company here|
 |Qihui Zhao|China Mobile|
 |Sandeep Karkala|Mavenir|
 
