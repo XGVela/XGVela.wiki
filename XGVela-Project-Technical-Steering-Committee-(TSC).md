@@ -32,8 +32,8 @@ A TSC chairperson shall be elected. Nominations for TSC chair will be faciliated
 
 The following dates have been established:
 
-* TSC chair nominations end on 10/09/2020
-* TSC chair election starts on 10/12/2020 and ends on 10/23/2020 using [Condorcet Internet Voting Service](https://civs.cs.cornell.edu/)
+* TSC chair nominations end on 10/16/2020
+* TSC chair election starts on 10/19/2020 and ends on 10/30/2020 using [Condorcet Internet Voting Service](https://civs.cs.cornell.edu/)
 
 **TSC Chairperson Nominations:**
 |Name|Company|
