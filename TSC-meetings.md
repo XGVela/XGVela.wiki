@@ -9,3 +9,4 @@ This Page contains minutes for TSC meeting.
 * [Sept. 15, 2020](https://github.com/XGVela/XGVela/wiki/Sept.-15,-2020)
 * [Sept 22, 2020 TSC Meeting Recording](https://zoom.us/rec/share/SWNlZ_qy9TNgvJThzRm3MKNyX3wHsvyvKIvyGfsBnDmuUCZ8znXNXmM3NUACAPcj.VzH5U7fc1z97K64G?startTime=1600779653000), [Sept 22, 2020 TSC Mtg Chat File](https://zoom.us/rec/sdownload/tK1Horda-7C8LQTkpErj248qUU5C9ZAS7zrR5ZWu5gpwmyrKZgxzYlxDWAYC5J8qI7F-WM9atCAe4r6I.Hw7CD9CON8-kWL0S)
 * [Sept 29, 2020](https://github.com/XGVela/XGVela/wiki/Sept-29,-2020)
+* [Oct 6, 2020](https://github.com/XGVela/XGVela/wiki/Oct-6-2020-TSC-Meeting)
