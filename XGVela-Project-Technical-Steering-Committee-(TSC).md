@@ -30,7 +30,7 @@ The initial TSC will be made up of one (1) member from each participating compan
 
 A TSC chairperson shall be elected. Nominations for TSC chair will be faciliated using the Project's GitHub WiKi (this page). Election for TSC Chair shall be faciliated using [Condorcet Internet Voting Service](https://civs.cs.cornell.edu/).
 
-The following dates have been established:
+The following dates have been established (dates have been moved out 1 week in respect of regional holidays):
 
 * TSC chair nominations end on 10/16/2020
 * TSC chair election starts on 10/19/2020 and ends on 10/30/2020 using [Condorcet Internet Voting Service](https://civs.cs.cornell.edu/)
