@@ -8,21 +8,21 @@ Per Section 4.b of the [Project Technical Charter](https://github.com/XGVela/XGV
 
 The initial TSC will be made up of one (1) member from each participating company as agreed by the founding members. One (1) alternative TSC member from each company may also be named. The TSC is made up as follows to date.
 
-|Name|Company|
-|:------|:------|
-|Anders Fagerlind|Ericsson|
-|Freeman He|Huawei|
-|Gergely Csatari|Nokia|
-|Huifeng Le|Intel|
-|Qihui Zhao|China Mobile|
-|Wang Changjin|ZTE|
-|Xiaohua Zhang|Wind River|
-|Azhar Sayeed|RedHat|
-|Ahmed ElSawwaf|STC|
-|Vance Shipley|SigScale|
-|Sandeep Karkala|Mavenir|
-|Zeyuan Huang|China Telecom|
-|Wenqiang Yang|China Unicom|
+|Name|Company|  |
+|:------|:------|:------ |
+|Qihui Zhao|China Mobile|TSC Chair|
+|Sandeep Karkala|Mavenir|TSC Co-Chair|
+|Anders Fagerlind|Ericsson|  |
+|Freeman He|Huawei|  |
+|Gergely Csatari|Nokia|  |
+|Huifeng Le|Intel|  |
+|Wang Changjin|ZTE|  |
+|Xiaohua Zhang|Wind River|  |
+|Azhar Sayeed|RedHat|  |
+|Ahmed ElSawwaf|STC|  |
+|Vance Shipley|SigScale|  |
+|Zeyuan Huang|China Telecom|  |
+|Wenqiang Yang|China Unicom|  |
 
 **TSC Nominations and Sign-up**- [Proposal - Additional TSC members (1 per participating company not already represented) may be nominated or sign-up for TSC membership with approval from existing TSC]
 
@@ -32,12 +32,12 @@ A TSC chairperson shall be elected. Nominations for TSC chair will be faciliated
 
 The following dates have been established (dates have been moved out 1 week in respect of regional holidays):
 
-* TSC chair nominations end on 10/16/2020. Nomination period has ended.
-* TSC chair election starts on 10/19/2020 and ends on 10/30/2020 using [Condorcet Internet Voting Service](https://civs.cs.cornell.edu/). Election is underway.
+* TSC chair nominations period ended on 10/16/2020.
+* TSC chair election started on 10/19/2020 and ended on 10/31/2020 using [Condorcet Internet Voting Service](https://civs.cs.cornell.edu/). Election [results](https://civs.cs.cornell.edu/cgi-bin/results.pl?id=E_5a6686734a0e310b).
 
 **TSC Chairperson Nominations:**
 
-Chairperson nomination period has ended as of 10/16/2020. Chairperson election is underway with the nominees below.
+Chairperson nomination period has ended as of 10/16/2020.
 |Name|Company|
 |:------|:------|
 |Qihui Zhao|China Mobile|
