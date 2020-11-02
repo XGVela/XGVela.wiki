@@ -20,7 +20,7 @@
    * [Contribution Guidelines (TBD)](https://github.com/XGVela/XGVela/wiki)
    * [Approval Process](https://github.com/XGVela/XGVela/wiki)
 
-* **Goverence**
+* **Governance**
    * [XGVela Project Technical Steering Committee (TSC)](https://github.com/XGVela/XGVela/wiki/XGVela-Project-Technical-Steering-Committee-(TSC))
 
 * **Reference**
