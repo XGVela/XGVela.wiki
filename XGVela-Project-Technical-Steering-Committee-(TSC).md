@@ -37,7 +37,7 @@ The following dates have been established (dates have been moved out 1 week in r
 
 **TSC Chairperson Nominations:**
 
-Chairperson nomination period has ended as of 10/16/2020.
+Chairperson nomination period ended as of 10/16/2020.
 |Name|Company|
 |:------|:------|
 |Qihui Zhao|China Mobile|
