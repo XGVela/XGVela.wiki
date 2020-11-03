@@ -13,7 +13,7 @@ The initial TSC will be made up of one (1) member from each participating compan
 |Qihui Zhao|China Mobile|TSC Chair|
 |Sandeep Karkala|Mavenir|TSC Co-Chair|
 |Anders Fagerlind|Ericsson|  |
-|Freeman He|Huawei|  |
+|Seshu Kumar|Huawei|  |
 |Gergely Csatari|Nokia|  |
 |Huifeng Le|Intel|  |
 |Wang Changjin|ZTE|  |
