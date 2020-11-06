@@ -2,9 +2,11 @@
 * Author: Qihui Zhao
 * Email: zhaoqihui@chinamoile.com
 * Version: 0
+* This page shows the newest version of doc. To review and leave comments, please go to: [https://docs.google.com/document/d/1LE2EbQTY8SF9dUf8oNv8s8PjO6bPz43W_L4Uh1oniZQ/edit#](https://docs.google.com/document/d/1LE2EbQTY8SF9dUf8oNv8s8PjO6bPz43W_L4Uh1oniZQ/edit#)
 
 
 ***
+
 
 # **Chapter 0: Introduction**
 
