@@ -3,5 +3,5 @@
 * LFN Entry Proposal
    * XGVela LFN Entry Document
        * **Action Item**: post draft on GitHub - Louis I.
-   * Seed code
-   * Release Plan/Release Schedule
+   * Seed code - ETA is December for seed code. - Sandeep/Qihui
+   * Release Plan/Release Schedule - Sandeep/Qihui
