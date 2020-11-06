@@ -8,4 +8,4 @@ This is the content of architecture document for XGVela
 
 [Chapter 2: General PaaS](XXXXXXXXXXXXXx)
 
-[Chapter 4: Telco PaaS](XXXXXXXXXXXXXx)
+[Chapter 4: Telco PaaS](https://github.com/XGVela/XGVela/wiki/Chapter-4:-Telco-PaaS)
