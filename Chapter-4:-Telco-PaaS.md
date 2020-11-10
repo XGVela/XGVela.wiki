@@ -2,6 +2,7 @@
 * Author: Sandeep Karkala
 * Email: sandeep.karkala@mavenir.com
 * Version: 0
+* This page shows the newest version of doc. To review and leave comments, please go to: [https://docs.google.com/document/d/1RxpapmSu5ZpXlpM8dtZTTzMHWVH2snDwjjeOa_3Nong/edit?usp=sharing](https://docs.google.com/document/d/1RxpapmSu5ZpXlpM8dtZTTzMHWVH2snDwjjeOa_3Nong/edit?usp=sharing)
 
 # Overview
 Telco network poses certain key challenges for a seamless cloud deployment as it involves multiple network functions from multiple vendors, all designed in their own form and shape, as each vendor tries to bring in their own differentiators.
