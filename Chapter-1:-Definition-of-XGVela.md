@@ -4,7 +4,7 @@
 * Author: Qihui Zhao
 * Email: zhaoqihui@chinamoile.com
 * Version: 0
-* This page shows the newest version of doc. To review and leave comments, please go to: [https://docs.google.com/document/d/1EKPLjpU0aoZTS7-g1idMp012BxgZZmyvy7FfD7MxhMM/edit#](https://docs.google.com/document/d/1EKPLjpU0aoZTS7-g1idMp012BxgZZmyvy7FfD7MxhMM/edit#)
+* This page shows the newest version of doc. To review and leave comments, please go to: [https://docs.google.com/document/d/1EKPLjpU0aoZTS7-g1idMp012BxgZZmyvy7FfD7MxhMM/edit?usp=sharing](https://docs.google.com/document/d/1EKPLjpU0aoZTS7-g1idMp012BxgZZmyvy7FfD7MxhMM/edit?usp=sharing)
 * Reviewer: Xu Pan(IBM)
 
 
