@@ -2,6 +2,6 @@ Agenda:
 
 Architecture document discussion
 
-* format
+* review format
 
 * assign reviewer for each chapter
