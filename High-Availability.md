@@ -1,6 +1,6 @@
-Tracking
+# Tracking
 
-Author(s):
+## Author(s):
 
 
 Name
@@ -12,16 +12,16 @@ asayeed@redhat.com
 
 
 
-
+Original File as google share - https://drive.google.com/file/d/1IvcMtxbGXmqjwCvmsnKRi-PR30nbUpwo/view?usp=sharing
 
 
 
 Version:
 0.5
 
-High Availability
+# High Availability
 
-Overview
+## Overview
 This document describes the high availability architecture, models and requirements for Telco’s consumption of xGVela. The requirements and architectures described in this document apply to general PaaS and xGVela components alike. Some of these requirements can be achieved through the tuning/deployment models of the platform and others can be achieved via the orchestration or workloads. 
 
 These requirements have been identified as MUST, SHOULD and SHALL to show mandatory, expected and optional behavior
@@ -30,7 +30,7 @@ Telcos deploy a cloud environment at the far edge, edge including regional locat
 
 The goal of this document is not to revisit the deployment models or define high availability for all the model but to highlight additional asks for Telco specific use cases and deployments
 
-High Availability for Telco Networks 
+## High Availability for Telco Networks 
 
 High availability is needed to ensure service availability and continuity. Enabling mechanisms are distributed throughout the system, at all levels, and the redundancy of the hardware and software subsystems eliminate single points of failure (SPOFs) that can affect the service. Control mechanisms for these redundant components are distributed to associated control and redundancy management systems. The control processes should be implemented at the lowest level that has sufficient scope to deal with the underlying failure scenarios, with escalation to higher-level mechanisms when failure cannot be handled at lower levels. This ensures that the fastest mechanisms are always used, as the remediation control loop times generally increase when the decision logic is moved up in the stack or into broader control domains.
 
@@ -42,21 +42,21 @@ The availability and continuity mechanisms use “intent”-driven interfaces. T
 
 The associated orchestration and control subsystems are always aware of both the intended configuration and the actual configuration, and can autonomously work to drive the system to intended state should there be deviations (either due to failures or due to intent changes). 
 
-Network Topology HA Considerations
+## Network Topology HA Considerations
 
 HA mechanisms associated with Network topology are out of scope of this document.
 
-Architecture 
+# Architecture 
 
 In the access network, redundancy mechanisms are more technology-specific, and also vary by the market or application. For example, redundancy and access connection redundancy are typically not supported for residential customers due to extra cost, while for large and critical business locations, redundancy may be supported all the way to the customer premises. Redundancy mechanisms need to be investigated in the context of the specific access technology, especially for mechanisms at the level of the subscriber interface. While topics like Network redundancy and HA are out of scope of this document, it is expected that Telcos will design the PaaS to be implemented with multiple network interfaces, hardware and software redundancies to be full HA.
 
 
-Deployment Models of PaaS.
+## Deployment Models of PaaS.
 
 xGVela PaaS can be deployed in the core DC, regional DC, in the central office, Metro or regional POPs, In building centers and far edge sites such as cell site aggregation locations, enterprise CPE, ruggedized IoT gateways etc. These are multiple nodes at core or regional locations to single nodes in far edge situations.
 Refer to picture below
 
-Requirements
+# Requirements
 Telco infrastructure can be divided into three categories for availability of the infrastructure. They are:
 
 No HA: For the infrastructure components – the high availability for services and applications can be achieved through stateful applications that can reconnect to different upstream or downstream devices and applications in case of failure. However, upon failure of the device, the application or the microservice running in that environment is shut down and no service is available from that instance of the application
@@ -75,11 +75,11 @@ The PaaS MUST accomplish graceful shutdown during degraded environment operation
 
 
 
-Non HA Operational environment for PaaS
+### Non HA Operational environment for PaaS
 
 This operational environment is a PaaS or its components deployed in a single nodes or a server in a remote location such as far edge. If the server/device fails there is no service – because there are no redundant servers. If it is a single node deployed then the PaaS is operating in a non-redundant environment and is prone to hardware or software failure. In such deployment models, Application HA may be accomplished where applications and network functions are lighted up across multiple single nodes and communicate with each other via a heartbeat function to detect failures or connect with each other upstream or downstream nodes and are activated either automatically or via orchestration during such failure scenarios. 
 
-Partial HA
+### Partial HA
 
 Partial HA can be defined as high availability under limited failures. In this scenario, the system is designed for optimal costs with minimum components to meet the basic HA requirements. So, under single failure or limited failures the PaaS continues to operate with no degradation in service. Once the threshold is crossed with respect to failure scenarios the PaaS goes into graceful shutdown mode or read only mode of operation
 
@@ -90,10 +90,7 @@ The compute node when reconnected back with the control plan MUST NOT evacuate t
 If the node reboots while disconnected from the control plane then the node MUST NOT operate or attempt to bring up the workloads as the node is no longer authenticated and is NOT operating under an environment of trust. This scenario is considered as a double or multiple failure and partial HA covers limited failures only.
 
 
-
-
-
-Full HA
+### Full HA
 
 Full HA is defined as the PaaS is operational in a highly available environment. These systems are designed with lots of redundancy in hardware and software components. The PaaS controllers operate in N+M or quorum mode where it can tolerate (n/2)-1, n>=3 node failures and still be fully functional. The system would be designed in such a way that node, link and application failures are tolerated including multiple failures. Full HA designs are more costly and at the discretion of the user or Telco. The amount of redundancy varies from deployment to deployment based on cost and operational comfort.
 
@@ -102,25 +99,25 @@ In full HA mode, multiple nodes are deployed with control plane and enough compu
 PaaS MUST continue to operate under multiple node/server failures until quorum is maintained. See next requirement.
 When controller quorum is lost, PaaS MUST operate in read only mode where applications that are running must remain up. No new applications can be scheduled in this mode of operation. This controller quorum is applicable to any control plane functions be it SDN, Infrastructure or other application controllers. The choice of deploying custom controllers in kubernetes is dependent on the application and the deployment model and replica sets for those custom controllers are defined as part kubernetes deployment
 
-Reporting Requirements
+## Reporting Requirements
 
 Following are the reporting requirements wrt to changes in HA operating scenarios
 
-Service chaining for HA
+## Service chaining for HA
 
-Existing Solution
+# Existing Solution
 Most of the existing PaaS platforms today have an HA model 
 Underlying PaaS vs xGVela - distinction in functionality
 
 
-Proposed Architecture - high level
+# Proposed Architecture - high level
 
-Pros and Cons 
+## Pros and Cons 
 of the proposed approach
 
-Gaps 
+## Gaps 
 
 List the gaps in the current architecture
 Analysis of where these gaps can be addressed
 
-Summary
+# Summary
