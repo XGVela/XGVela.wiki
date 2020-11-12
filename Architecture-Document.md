@@ -10,4 +10,4 @@ This is the content of architecture document for XGVela
 
 [Chapter 4: Telco PaaS](https://github.com/XGVela/XGVela/wiki/Chapter-4:-Telco-PaaS)
 
-[Chapter 5: High Availability]
+[Chapter 5: High Availability](https://github.com/XGVela/XGVela/wiki/High-Availability)
