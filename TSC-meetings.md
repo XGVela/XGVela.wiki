@@ -13,3 +13,4 @@ This Page contains minutes for TSC meeting.
 * [Oct 27, 2020](https://github.com/XGVela/XGVela/wiki/Oct-27,-2020)
 * [Nov 3, 2020](https://github.com/XGVela/XGVela/wiki/Nov-3,-2020)
 * [Nov. 10, 2020](https://github.com/XGVela/XGVela/wiki/Nov.-10,-2020)
+* [Nov. 17, 2020](https://github.com/XGVela/XGVela/wiki/Nov.-17,-2020)
