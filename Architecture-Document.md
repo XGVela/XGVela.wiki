@@ -4,8 +4,6 @@ This is the content of architecture document for XGVela
 
 [Chapter 1: Definition of XGVela](https://docs.google.com/document/d/1EKPLjpU0aoZTS7-g1idMp012BxgZZmyvy7FfD7MxhMM/edit?usp=sharing)
 
-[Chapter 2: General PaaS](XXXXXXXXXXXXXx)
-
 [Chapter 4: Telco PaaS](https://docs.google.com/document/d/1RxpapmSu5ZpXlpM8dtZTTzMHWVH2snDwjjeOa_3Nong/edit?usp=sharing)
 
 [Chapter 5: High Availability](https://drive.google.com/file/d/1IvcMtxbGXmqjwCvmsnKRi-PR30nbUpwo/view?usp=sharing)
