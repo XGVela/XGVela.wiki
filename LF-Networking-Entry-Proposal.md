@@ -17,6 +17,15 @@ Mandatory criteria for successful completion of the LFN Entry Review is document
 * What is the top-level technical decision-making body for the project, analogous to a TSC, to which the TAC should look for interfaces?
 Additionally, the review will confirm that the incoming project scope is within the scope of the LFN.
 
+Cross-Community Collaboration- LF and LFN promotes and requires cross-community collaboration among its projects that benefits all.
+
+These complementory projects provide cross-communtity collaboration opportunities:
+
+* [ONAP](https://www.onap.org/)
+* Anuket - formally [OPNFV](https://www.opnfv.org/) and [CNTT](https://www.lfnetworking.org/about/cntt/)
+* [Kuberef](https://wiki.opnfv.org/display/KUB)
+* [OVP](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25362538)
+
 **Timeline:**
 1.  Seed code available - week of Dec 18, 2020
     * Seed code must be on publically available repositories.
