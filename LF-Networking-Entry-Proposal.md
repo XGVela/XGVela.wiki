@@ -21,18 +21,25 @@ Cross-Community Collaboration- LF and LFN promotes and requires cross-community 
 
 These complementory projects provide cross-communtity collaboration opportunities:
 
-* [ONAP](https://www.onap.org/)
-* Anuket - formally [OPNFV](https://www.opnfv.org/) and [CNTT](https://www.lfnetworking.org/about/cntt/)
-* [Kuberef](https://wiki.opnfv.org/display/KUB)
-* [OVP](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25362538)
+* [ONAP](https://www.onap.org/) - _what is the tie-in?_
+* Anuket - formally [OPNFV](https://www.opnfv.org/) and [CNTT](https://www.lfnetworking.org/about/cntt/) - _what is the tie-in?_
+* [Kuberef](https://wiki.opnfv.org/display/KUB) - _what is the tie-in?_
+* [OVP](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=25362538) - _what is the tie-in?_
+
+
 
 **Timeline:**
 1.  Seed code available - week of Dec 18, 2020
-    * Seed code must be on publically available repositories.
-2. TAC induction paperwork completed by Jan 8, 2021
+    * Seed code must be on publically available repositories
+2. TAC induction paperwork completed by Dec 30, 2020
     * **Entry Document** (moved to google docs)
+3. XGVela needs to assign a TAC representative who speaks for the project and provides periodic updates as requested by the TAC by Jan 8
 3. Project announces its intention to undergo LFN induction review: Jan 8, 2021
+    * The TAC representative notifies via TAC mailing list
 4. Present the project to the TAC on January 13, 2021, 3pm UTC
+    * The TAC representative presents the entry proposal to the TAC
+    * LF Program Manager provides project support
 5. LF Board Review: January 20, 2021
+    * Who from the project sis to be on this call?
 6. Public Launch as an LFN project
     * Launch must include quotes from member companies
