@@ -4,17 +4,6 @@ This page discribes the process, requirments, and timeline for entry proposal un
 
 A detailed description of the LFN Project Lifecycle including project review for LFN entry can be found here: [LFN Project Lifecycle](https://wiki.lfnetworking.org/display/LN/LFN+Project+Lifecycle)
 
-Mandatory criteria for successful completion of the LFN Entry Review is documented governance that is clear, complete, and easily and obviously accessible (such as a link from of the project's main page). That governance must minimally specify:
-
-* Project Roles.
-* How people come to fill project roles.
-* How people are removed from project roles.
-* Who currently fills all project roles.
-* How disputes are definitively resolved (usually by majority vote).
-* How governance evolves over time.
-* What is the top-level technical decision-making body for the project, analogous to a TSC, to which the TAC should look for interfaces?
-Additionally, the review will confirm that the incoming project scope is within the scope of the LFN.
-
 **Requirements:**
 
 Mandatory criteria for successful completion of the LFN Entry Review is documented _**Governance**_ that is clear, complete, and easily and obviously accessible (such as a link from of the project's main page). That governance must minimally specify:
