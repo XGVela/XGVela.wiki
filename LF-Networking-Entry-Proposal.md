@@ -42,6 +42,6 @@ These complementory projects provide cross-communtity collaboration opportunitie
     * The TAC representative presents the entry proposal to the TAC
     * LF Program Manager provides project support
 5. LF Board Review: January 20, 2021
-    * Who from the project sis to be on this call?
+    * Who from the project is to be on this call?
 6. Public Launch as an LFN project
     * Launch must include quotes from member companies
