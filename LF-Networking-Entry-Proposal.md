@@ -1,5 +1,7 @@
 This page discribes the process, requirments, and timeline for entry proposal under the LFN unbrella.
 
+**Quick Link to LF Networking Entry Document:** [XGVela Entry Document](https://drive.google.com/file/d/1AuveaKJjMZFEsylynG2NW1JpBpzEg1tr/view?usp=sharing)
+
 **Entry Process:**
 
 A detailed description of the LFN Project Lifecycle including project review for LFN entry can be found here: [LFN Project Lifecycle](https://wiki.lfnetworking.org/display/LN/LFN+Project+Lifecycle)
