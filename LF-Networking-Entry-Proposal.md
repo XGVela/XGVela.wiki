@@ -32,7 +32,7 @@ These complementory projects provide cross-communtity collaboration opportunitie
 1.  Seed code available - week of Dec 18, 2020
     * Seed code must be on publically available repositories
 2. TAC induction paperwork completed by Dec 30, 2020
-    * **Entry Document** (moved to google docs)
+    * [XGVela Entry Document](https://drive.google.com/file/d/1AuveaKJjMZFEsylynG2NW1JpBpzEg1tr/view?usp=sharing) (moved to google docs)
 3. XGVela needs to assign a TAC representative who speaks for the project and provides periodic updates as requested by the TAC by Jan 8
 3. Project announces its intention to undergo LFN induction review: Jan 8, 2021
     * The TAC representative notifies via TAC mailing list
