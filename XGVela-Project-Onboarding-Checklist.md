@@ -3,9 +3,9 @@
 * [X] LF to provide draft template of Project Contribution Agreement  - XGVela does not require PCA
 * [X] LF to provide draft template of Technical Charter- listed on PPTracker:  technical charter
 * [X] LF provides initial PR support, initial website landing page and community introductions
-Dedicated webinar on project May/June - 22 Jun 2020 Virual June Dev & Testing Event
-Create mail lists - xgvela-tsc created
-Create Slack instance20 May 2020 
+     * [X] Dedicated webinar on project May/June - [June 2020 Virtual LFN Developer & Testing Forum](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=34604523)
+* [X] Create mail lists - xgvela-tsc created
+* [X] Create Slack instance20 May 2020 
 Setup recurring TSC meeting29 May 2020 
 Website/Domain
 domain - xgvela.org created 23 Apr 2020 
