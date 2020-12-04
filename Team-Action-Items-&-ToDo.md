@@ -1,6 +1,8 @@
 **Open Action Items:**
 * [ ] Submit Topic Proposals for [2021 February LFN Developer & Testing Forum](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=46106257)
 * [ ] Complete [LFN Entry Proposal](https://github.com/XGVela/XGVela/wiki/LF-Networking-Entry-Proposal) per timeline
+    * [ ] CICD Plan - Seshu have lead
+    * [ ] Setup GitHub Actions - Sandeep has lead
 
 **Closed Action Items**
 * [X] Establish TSC and TSC Chair
