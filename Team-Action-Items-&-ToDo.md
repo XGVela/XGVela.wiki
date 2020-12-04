@@ -3,6 +3,7 @@
 * [ ] Complete [LFN Entry Proposal](https://github.com/XGVela/XGVela/wiki/LF-Networking-Entry-Proposal) per timeline
     * [ ] CICD Plan - Seshu have lead
     * [ ] Setup GitHub Actions - Sandeep has lead
+* [ ] Build Server - Azhar/Q
 
 **Closed Action Items**
 * [X] Establish TSC and TSC Chair
