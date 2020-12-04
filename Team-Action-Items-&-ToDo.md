@@ -4,6 +4,7 @@
     * [ ] CICD Plan - Seshu have lead
     * [ ] Setup GitHub Actions - Sandeep has lead
 * [ ] Build Server - Azhar/Q
+* [ ] Read The Docs- issues with RST Formating - Louis
 
 **Closed Action Items**
 * [X] Establish TSC and TSC Chair
