@@ -34,7 +34,7 @@
    * [Meetings](https://github.com/XGVela/XGVela/wiki/XGVela-Meetings)
    * [Regular Meeting Minutes](https://github.com/XGVela/XGVela/wiki/Meeting-Minutes)
    * [TSC Meetings](https://github.com/XGVela/XGVela/wiki/TSC-meetings)
-   * Upcoming Events
+   * [Upcoming Events](https://github.com/XGVela/XGVela/wiki/Upcoming-Events)
    * [Past Events](https://github.com/XGVela/XGVela/wiki/Past-Events)
 
 * [**Team Action Items/ToDo's**](https://github.com/XGVela/XGVela/wiki/Team-Action-Items-ToDo)
