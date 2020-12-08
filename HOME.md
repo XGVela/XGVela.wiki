@@ -22,6 +22,7 @@
 
 * **Governance**
    * [XGVela Project Technical Steering Committee (TSC)](https://github.com/XGVela/XGVela/wiki/XGVela-Project-Technical-Steering-Committee-(TSC))
+   * [Technical Steering Committee Charter____Draft-Open for Community Review Input](https://github.com/XGVela/XGVela/wiki/Technical-Steering-Committee-Charter____Draft--Open-for-Community-Review-Input)
    * [LF Networking Entry Proposal](https://github.com/XGVela/XGVela/wiki/LF-Networking-Entry-Proposal)
 
 * **Reference**
