@@ -4,6 +4,7 @@
     * [ ] CICD Plan - Seshu has lead
     * [ ] Setup GitHub Actions - Sandeep has lead
 * [ ] Build Server - Azhar/Qihui
+    * [ ] Build Server Configs/requirements - Sandeep
 * [ ] Read The Docs- issues with RST Formating - Louis
 
 **Closed Action Items**
