@@ -6,6 +6,9 @@
     * [ ] CICD Plan - Seshu has lead
     * [ ] Setup GitHub Actions - Sandeep has lead
     * [ ] Need quotes from member companies for LFN press release (why is the company participating, goals)
+
+==ENTER MEMBER COMPANY QUOTES HERE:==
+
 * [ ] Build Server - Azhar/Qihui
     * [ ] A common build environment is being discussed using OpenShift online with Red Hat.
     * [ ] Build Server Configs/requirements - Sandeep
