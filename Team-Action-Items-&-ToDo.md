@@ -1,5 +1,5 @@
 **Open Action Items:**
-* [ ] Submit Topic Proposals for [2021 February LFN Developer & Testing Forum](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=46106257)
+* [ ] Submit Topic Proposals for [2021 February LFN Developer & Testing Forum](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=46106257) - Sandeep, Seshu, Azhar
 * [ ] Complete [LFN Entry Proposal](https://github.com/XGVela/XGVela/wiki/LF-Networking-Entry-Proposal) per timeline
     * [ ] CICD Plan - Seshu has lead
     * [ ] Setup GitHub Actions - Sandeep has lead
