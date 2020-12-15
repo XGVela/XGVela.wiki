@@ -3,9 +3,11 @@
 * [ ] Complete [LFN Entry Proposal](https://github.com/XGVela/XGVela/wiki/LF-Networking-Entry-Proposal) per timeline
     * [ ] CICD Plan - Seshu has lead
     * [ ] Setup GitHub Actions - Sandeep has lead
+    * [ ] Need quotes from member companies for LFN press release (why is the company participating, goals)
 * [ ] Build Server - Azhar/Qihui
     * [ ] A common build environment is being discussed using OpenShift online with Red Hat.
-* [ ] Read The Docs- issues with RST Formating - Louis
+    * [ ] Build Server Configs/requirements - Sandeep
+* [ ] Read The Docs- need help to find the best way to write the RSTs. Any recommendataion on the IDE, or tools - Louis
 
 **Closed Action Items**
 * [X] Establish TSC and TSC Chair
