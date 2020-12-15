@@ -48,6 +48,9 @@ Election of a TSC Chair/Coordinator shall use a multiple-candidate method, e.g.:
 * Any Active Community Member (regardless of LFN membership), is eligible to vote in a TSC election.
 * Eligibility is effective as of the date and time the nomination process starts.
 
+#### TSC Term Duration
+* TSC term duration is 1 year starting in October of the calendar year. Elections will be held in October for the calendar year.
+
 #### TSC Member Candidates
 * There are no limitations on the number of candidates that can run for a TSC seat, nor is there a limit to the number of candidates from any company, or group of related companies that can run in a TSC election
 * Candidates must self nominate
