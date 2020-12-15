@@ -4,7 +4,7 @@
     * [ ] CICD Plan - Seshu has lead
     * [ ] Setup GitHub Actions - Sandeep has lead
 * [ ] Build Server - Azhar/Qihui
-    * [ ] Build Server Configs/requirements - Sandeep
+    * [ ] A common build environment is being discussed using OpenShift online with Red Hat.
 * [ ] Read The Docs- issues with RST Formating - Louis
 
 **Closed Action Items**
@@ -20,3 +20,6 @@
 * [X] Websites:(http//:xgvela.org) - completed; setup and established
 * [X] Project Health metrics - using [GetHub Insights](https://github.com/XGVela/XGVela/pulse) until the project comes under [LFN TAC](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=327908), then move to LX Insights
 * [X] Set up Slack channel, WeChat, etc. - Completed; Slank channel is setup
+* [ ] Build Server - Azhar/Qihui
+    * [X] Use CRC (Code Ready Containers) and or OKD for any private build environments - both are upstream and open source and install information is listed on the OKD project page. A common build environment is being discussed using OpenShift online with Red Hat.
+    * [X] Build Server Configs/requirements - Sandeep : Complete- Sandeep provided the requirements to Azhar
