@@ -11,7 +11,9 @@
 * [ ] Build Server - Azhar/Qihui
     * [ ] A common build environment is being discussed using OpenShift online with Red Hat.
     * [ ] Build Server Configs/requirements - Sandeep
-* [ ] Read The Docs- need help to find the best way to write the RSTs. Any recommendataion on the IDE, or tools - Louis
+* [X] Read The Docs- need help to find the best way to write the RSTs. Any recommendataion on the IDE, or tools - Louis
+    * LFN recommends [Marketplace](https://marketplace.visualstudio.com/items?itemName=lextudio.restructuredtext)
+    * Other resources: [Tool Support](https://stackoverflow.com/questions/2746692/restructuredtext-tool-support/2747041#2747041)
 
 **Closed Action Items**
 * [X] Establish TSC and TSC Chair
