@@ -39,9 +39,9 @@ These complementory projects provide cross-communtity collaboration opportunitie
 3. Project announces its intention to undergo LFN induction review: Jan 8, 2021
     * The TAC representative notifies via TAC mailing list
 4. Present the project to the TAC on January 13, 2021, 3pm UTC
-    * The TAC representative presents the entry proposal to the TAC
+    * The TAC representative presents the entry proposal to the TAC - slide presentation = YES (streamlined version of the Proposal Doc)
     * LF Program Manager provides project support
 5. LF Board Review: January 20, 2021
-    * Who from the project is to be on this call?
+    * Who from the project is to be on this call? TSC Chair and Co-Chair invited to a timeslot in the board meeting
 6. Public Launch as an LFN project
     * Launch must include quotes from member companies
