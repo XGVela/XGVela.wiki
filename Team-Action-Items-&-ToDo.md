@@ -8,7 +8,7 @@
 
 ==ENTER MEMBER COMPANY QUOTES HERE:==
 
-* [ ] Build Server - Azhar/Qihui
+* [ ] Build Environment - Azhar/Qihui
     * [ ] A common build environment is being discussed using OpenShift online with Red Hat.
     * [ ] Build Server Configs/requirements - Sandeep
 * [X] Read The Docs- need help to find the best way to write the RSTs. Any recommendataion on the IDE, or tools - Louis
