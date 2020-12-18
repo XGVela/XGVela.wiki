@@ -1,6 +1,6 @@
 |*Meeting Type*|*Meeting Details*|*Meeting Minutes*         |
-|Kickoff Meeting|Thursday, May 21, 2020 @12:00 UTC|"Minutes":https://github.com/XGVela/XGVela/wiki/Meeting-Minutes|
-|Regular Meeting (Global)| Every Friday @ 13:00 UTC   
+|Kickoff Meeting|Thursday, May 21, 2020 @13:00 UTC|"Minutes":https://github.com/XGVela/XGVela/wiki/Meeting-Minutes|
+|Project Status Meeting (bi-weekly)| Every other Friday @ 13:00 UTC   
  Zoom bridge:
 "https://zoom.us/j/95137785359?pwd=eDhXSmJXdVVKOUpUcnNaS0N4d3FUdz09":https://zoom.us/j/95137785359?pwd=eDhXSmJXdVVKOUpUcnNaS0N4d3FUdz09 |"Minutes":https://github.com/XGVela/XGVela/wiki/Meeting-Minutes|
 |TSC Meeting
