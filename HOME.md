@@ -32,7 +32,7 @@
    * [Documentation License (Creative Commons Attribution 4.0 International License)](http://creativecommons.org/licenses/by/4.0/)
 
 * **Logistics**
-   * [Meetings](https://github.com/XGVela/XGVela/wiki/XGVela-Meetings)
+   * [Meeting Logistics](https://github.com/XGVela/XGVela/wiki/XGVela-Meetings)
    * [Project Status Meetings (bi-weekly)](https://github.com/XGVela/XGVela/wiki/Meeting-Minutes)
    * [TSC Meetings](https://github.com/XGVela/XGVela/wiki/TSC-meetings)
    * [Upcoming Events](https://github.com/XGVela/XGVela/wiki/Upcoming-Events)
