@@ -7,8 +7,8 @@
     * [ ] Need quotes from member companies for LFN press release (why is the company participating, goals)
 
 ==ENTER MEMBER COMPANY QUOTES HERE:==
+
 "Building well managed functions is ensured by using XGVela."  -- Vance Shipley, CEO SigScale  
-====
 
 * [ ] Build Environment - Azhar/Qihui
     * [ ] A common build environment is being discussed using OpenShift online with Red Hat.
