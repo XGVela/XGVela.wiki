@@ -6,5 +6,5 @@
 |TSC Meeting
 (Open to public but only for technical topics)| Every Tuesday @ 13:00 UTC
 Zoom bridge:
-"https://zoom.us/j/95282670859?pwd=Y2tZSGJGTVp3NGYwZHljMEhraG81UT09 |"Minutes":https://github.com/XGVela/XGVela/wiki/TSC-meeting|
+https://zoom.us/j/95282670859?pwd=Y2tZSGJGTVp3NGYwZHljMEhraG81UT09 |"Minutes":https://github.com/XGVela/XGVela/wiki/TSC-meeting|
 
