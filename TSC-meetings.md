@@ -20,4 +20,4 @@ This Page contains minutes for TSC meeting.
 ***
 ## 2021
 
-* [Jan. 1, 2021](https://github.com/XGVela/XGVela/wiki/Jan.-5,-2021)
+* [Jan 5, 2021](https://github.com/XGVela/XGVela/wiki/Jan.-5,-2021)
