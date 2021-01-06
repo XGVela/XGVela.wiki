@@ -14,3 +14,4 @@
 * [October 9, 2020](https://github.com/XGVela/XGVela/wiki/October-9,-2020)
 * [November 6, 2020](https://github.com/XGVela/XGVela/wiki/November-6,-2020)
 * [December 4, 2020](https://github.com/XGVela/XGVela/wiki/December-4,-2020)
+* [January 8, 2021](https://github.com/XGVela/XGVela/wiki/January-8,-2021)
