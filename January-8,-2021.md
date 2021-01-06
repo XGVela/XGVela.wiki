@@ -1,0 +1,9 @@
+**Agenda**
+* 2021 February Virtual LFN Developer and Testing Forum Topics Proposals
+   * https://wiki.lfnetworking.org/pages/viewpage.action?pageId=46106257
+   * Event Registration: https://events.linuxfoundation.org/lfn-dev-test-forum/
+* Discussion: proposal to align Release 1 to KubeCon + CloudNativeCon 2021 North America (October 12-15):
+   * https://www.cncf.io/events/kubecon-cloudnativecon-north-america-2021/
+   * https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/
+   * Demo opportunity
+   * Press opportunities
