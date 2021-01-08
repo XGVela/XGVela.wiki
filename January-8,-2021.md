@@ -7,3 +7,4 @@
    * https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/
    * Demo opportunity
    * Press opportunities
+* LFN Induction dry run on 01/12 TSC meeting?
