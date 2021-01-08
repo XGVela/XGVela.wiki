@@ -3,10 +3,19 @@
    * https://wiki.lfnetworking.org/pages/viewpage.action?pageId=46106257
    * [Topics Proposal Page](https://wiki.lfnetworking.org/display/LN/2021+February+Developer+Topic+Proposals)
    * Event Registration: https://events.linuxfoundation.org/lfn-dev-test-forum/
-   * Topic proposal- Overview of seed code packages/repos
+   * Topic proposal 1- Overview of seed code packages/repos (telco paas functionalities) - Sandeep
+   * Topic proposal 2- Infrastructures and plan of XGVela - Seshu
+   * Topic proposal 3- Plenary session about XGVela - moderator Qihui (commonly asked questions & prepared answers), question answered by tsc team
+   * Topic proposal 4- Open house (Q&A session, thoughts collection and exchange) - Qihui, Seshu, Sandeep, Azhar, Vance, Saad, Louis, TSC community
+   
+   * potential topic for future event: NGMN use cases after their first release (April); 
+
 * Discussion: proposal to align Release 1 to KubeCon + CloudNativeCon 2021 North America (October 12-15):
    * https://www.cncf.io/events/kubecon-cloudnativecon-north-america-2021/
    * https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/
    * Demo opportunity
    * Press opportunities
+
 * LFN Induction dry run on 01/12 TSC meeting?
+   * Yes!
+   * 01/13 at 15:20 UTC
