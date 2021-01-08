@@ -8,6 +8,13 @@
 
 ==ENTER MEMBER COMPANY QUOTES HERE:==
 
+* [ ] Potential topic for future event: NGMN use cases after their first release (April)
+* [ ] Saad request further specifications and architecture of platform from operators' view (not just from vendors' view)
+    * [ ] Saad take the lead
+    * [ ] more operators and operator inputs are needed
+    * [ ] special operator group to collect questions, solutions, use cases and requirements
+    * [ ] whitepaper/docs about operators
+
 "Building well managed functions is ensured by using XGVela."  -- Vance Shipley, CEO SigScale  
 
 * [ ] Build Environment - Azhar/Qihui
