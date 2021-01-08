@@ -3,10 +3,11 @@
    * https://wiki.lfnetworking.org/pages/viewpage.action?pageId=46106257
    * [Topics Proposal Page](https://wiki.lfnetworking.org/display/LN/2021+February+Developer+Topic+Proposals)
    * Event Registration: https://events.linuxfoundation.org/lfn-dev-test-forum/
-   * Topic proposal 1- Overview of seed code packages/repos (telco paas functionalities) - Sandeep
+   * Topic proposal 4- Overview of seed code packages/repos (telco paas functionalities) - Sandeep
    * Topic proposal 2- Infrastructures and plan of XGVela - Seshu
-   * Topic proposal 3- Plenary session about XGVela - moderator Qihui (commonly asked questions & prepared answers), question answered by tsc team
-   * Topic proposal 4- Open house (Q&A session, thoughts collection and exchange) - Qihui, Seshu, Sandeep, Azhar, Vance, Saad, Louis, TSC community
+   * Topic proposal 1- Plenary session about XGVela - moderator Qihui (commonly asked questions & prepared answers), question answered by tsc team
+   * Topic proposal 5- Open house (Q&A session, thoughts collection and exchange) - Qihui, Seshu, Sandeep, Azhar, Vance, Saad, Louis, TSC community
+   * Topic proposal 3- Operator requirements for XGVela - Saad
    
    * potential topic for future event: NGMN use cases after their first release (April); 
 
@@ -19,3 +20,10 @@
 * LFN Induction dry run on 01/12 TSC meeting?
    * Yes!
    * 01/13 at 15:20 UTC
+
+* Detailed code walk through plan - Sandeep
+* Saad request further specifications and architecture of platform from operators' view (not just from vendors' view)
+   * Saad take the lead
+   * more operators and operator inputs are needed
+   * special operator group to collect questions, solutions, use cases and requirements
+   * whitepaper/docs about operators 
