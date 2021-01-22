@@ -7,5 +7,5 @@
       * 1500 to 1530 Break
       * 1730 UTC End
 * LFN Induction
-   * TAC Action Item to update governance (PTLs) - who has lead?
+   * TAC Action Item to update governance (PTLs) - Qihui and Seshu have lead.
    * Next and Final Step: LFN Governing Board consideration, January 27, 2021 (LFN internal meeting)
