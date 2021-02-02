@@ -9,3 +9,5 @@ This is the content of architecture document for XGVela
 [Chapter 4: Telco PaaS](https://docs.google.com/document/d/1RxpapmSu5ZpXlpM8dtZTTzMHWVH2snDwjjeOa_3Nong/edit?usp=sharing)
 
 [Chapter 5: High Availability](https://drive.google.com/file/d/1IvcMtxbGXmqjwCvmsnKRi-PR30nbUpwo/view?usp=sharing)
+
+[Chapter 6: Networking Requirements](https://github.com/XGVela/XGVela/blob/master/doc/Architecture%20Documents/xGVela_Networking_Requirements.docx)
