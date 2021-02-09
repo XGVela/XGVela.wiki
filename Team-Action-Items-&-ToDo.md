@@ -1,5 +1,10 @@
 **Open Action Items:**
-* [ ] TAC Action Item on goveranance - 02/12 review and make final
+* [ ] TAC Action Item on governance
+  * Proposed Timeline:
+      * [ ] Finalize on project governance – 02/12
+      * [ ] Email LFN TAC with updated governance links – 02/15 End of Day
+      * [ ] Attend TAC meeting to answer any questions – 02/24
+
 * [ ] Setup GitHub Actions - Sandeep has lead
 * [ ] Need quotes from member companies for LFN press release (why is the company participating, goals)
 * [ ] Potential topic for future event: NGMN use cases after their first release (April)
