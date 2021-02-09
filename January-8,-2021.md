@@ -26,4 +26,8 @@
    * Saad take the lead
    * more operators and operator inputs are needed
    * special operator group to collect questions, solutions, use cases and requirements
-   * whitepaper/docs about operators 
+   * whitepaper/docs about operators
+
+**[Recording](https://zoom.us/rec/share/uW3gqum_w9Mn3tm6pMe58tBhr6jSPRmtJw6_GD8ZXpX9d00fLi5WQeHJ7O8VbKve.SK70VgI4iwti-duG?startTime=1610111080000)**
+
+Chat not used
