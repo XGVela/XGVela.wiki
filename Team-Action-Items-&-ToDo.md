@@ -1,4 +1,5 @@
 **Open Action Items:**
+* [ ] TAC Action Item on goveranance - 02/12 review and make final
 * [ ] Setup GitHub Actions - Sandeep has lead
 * [ ] Need quotes from member companies for LFN press release (why is the company participating, goals)
 * [ ] Potential topic for future event: NGMN use cases after their first release (April)
