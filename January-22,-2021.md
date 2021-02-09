@@ -9,3 +9,7 @@
 * LFN Induction
    * TAC Action Item to update governance (PTLs) - Qihui and Seshu have lead.
    * Next and Final Step: LFN Governing Board consideration, January 27, 2021 (LFN internal meeting)
+
+**[Recording](https://zoom.us/rec/share/nWPXow8VkNw1urif-a4xuBSwcbhHlZbt5c3YC-bFFBMyeqy9ong4ecD4rp9vNYsy.3an_5nqu_VDmb_6o?startTime=1611321593000)**
+
+**[Chat File](https://zoom.us/rec/sdownload/usVmJfg1F_3--82GHgk2waF2A_fusZyY_e2he7xADYDEYU1smVj4axvNeAnKMkK6ptVt5yePDhFzfpsr.512dnb3XTTrbSf-S)**
