@@ -20,7 +20,7 @@
    * [Contribution Guidelines (TBD)](https://github.com/XGVela/XGVela/wiki)
    * [Approval Process](https://github.com/XGVela/XGVela/wiki)
 
-* **[Governance](https://wiki.lfnetworking.org/display/XGVela/Governance)** - Governance links are now redirecting to the new XGVela Confluence site. All updates must be made in Confluence.
+* **[Governance](https://wiki.lfnetworking.org/display/XGVela/Governance)** - Governance links are now redirecting to the new XGVela Confluence site. All Governance updates must be made in Confluence.
    * [XGVela Project Technical Steering Committee (TSC)](https://wiki.lfnetworking.org/display/XGVela/Technical+Steering+Committee+%28TSC%29%2C+Code+of+Conduct%2C+and+Elections) Redirecting to Confluence
    * [TSC Operations and Procedures](https://wiki.lfnetworking.org/display/XGVela/TSC+Operations+and+Procedures)  Redirecting to Confluence
    * [Project Operations and Procedures](https://wiki.lfnetworking.org/display/XGVela/Project+Operations+and+Procedures)  Redirecting to Confluence
