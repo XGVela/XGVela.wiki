@@ -4,7 +4,9 @@ This is the content of architecture document for XGVela
 
 [Chapter 1: Definition of XGVela](https://docs.google.com/document/d/1EKPLjpU0aoZTS7-g1idMp012BxgZZmyvy7FfD7MxhMM/edit?usp=sharing)
 
-[Chapter 3: Paas Management](https://docs.google.com/document/d/1U8fdzYsjmylz1kx6PRD66jnf01NCqxRCvrgxTdTpUOE/edit?usp=sharing)
+[Chapter 2: Paas Management](https://docs.google.com/document/d/1U8fdzYsjmylz1kx6PRD66jnf01NCqxRCvrgxTdTpUOE/edit?usp=sharing)
+
+[Chapter 3: General PaaS](https://docs.google.com/document/d/1VXHoJkGVZNwHnkK3rLL7fchY0zyhf2gygmPmEGK9TOQ/edit?usp=sharing)
 
 [Chapter 4: Telco PaaS](https://docs.google.com/document/d/1RxpapmSu5ZpXlpM8dtZTTzMHWVH2snDwjjeOa_3Nong/edit?usp=sharing)
 
