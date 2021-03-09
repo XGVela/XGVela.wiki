@@ -1,5 +1,6 @@
 **Open Action Items:**
 * [ ] Setup GitHub Actions - Sandeep has lead
+* [ ] GitHub wiki to Confluence migration
 * [ ] Need quotes from member companies for LFN press release (why is the company participating, goals)
 * [ ] Potential topic for future event: NGMN use cases after their first release (April)
 * [ ] Saad request further specifications and architecture of platform from operators' view (not just from vendors' view)
