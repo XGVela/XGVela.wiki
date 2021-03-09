@@ -1,10 +1,4 @@
 **Open Action Items:**
-* [ ] TAC Action Item on governance
-  * Proposed Timeline:
-      * [ ] Finalize on project governance – 02/12
-      * [ ] Email LFN TAC with updated governance links – 02/15 End of Day
-      * [ ] Attend TAC meeting to answer any questions – 02/24
-
 * [ ] Setup GitHub Actions - Sandeep has lead
 * [ ] Need quotes from member companies for LFN press release (why is the company participating, goals)
 * [ ] Potential topic for future event: NGMN use cases after their first release (April)
@@ -13,8 +7,9 @@
     * [ ] more operators and operator inputs are needed
     * [ ] special operator group to collect questions, solutions, use cases and requirements
     * [ ] whitepaper/docs about operators
+* [ ] Company quotes for Press Release -->
 
-"Building well managed functions is ensured by using XGVela."  -- Vance Shipley, CEO SigScale  
+         "Building well managed functions is ensured by using XGVela."  -- Vance Shipley, CEO SigScale  
 
 * [ ] Build Environment - Azhar/Qihui
     * [ ] A common build environment is being discussed using OpenShift online with Red Hat.
@@ -23,6 +18,11 @@
 * [ ] Appoint [XGVela Marketing Liaison](https://lists.xgvela.org/g/xgvela-tsc/topic/xgvela_marketing_liaison_to/80491317?p=,,,20,0,0,0::recentpostdate%2Fsticky,,,20,2,0,80491317)
 
 **Closed Action Items**
+* [X] TAC Action Item on governance
+  * Proposed Timeline:
+      * [X] Finalize on project governance – 02/12
+      * [X] Email LFN TAC with updated governance links – 02/15 End of Day
+      * [X] Attend TAC meeting to answer any questions – 02/24
 * [X] Submit Topic Proposals for [2021 February LFN Developer & Testing Forum](https://wiki.lfnetworking.org/pages/viewpage.action?pageId=46106257) - Sandeep, Seshu, Azhar
     * [Event Registration Page](https://events.linuxfoundation.org/lfn-dev-test-forum/)
 * [X] Complete [LFN Entry Proposal](https://github.com/XGVela/XGVela/wiki/LF-Networking-Entry-Proposal) per timeline
