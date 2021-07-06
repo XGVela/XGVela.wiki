@@ -41,3 +41,4 @@ This Page contains minutes for TSC meeting.
 * [June 15, 2021](https://github.com/XGVela/XGVela/wiki/June-15,-2021)
 * [June 22, 2021](https://github.com/XGVela/XGVela/wiki/June-22,-2021)
 * [June 29, 2021](https://github.com/XGVela/XGVela/wiki/June-29%EF%BC%8C-2021)
+* [July 6, 2021](https://github.com/XGVela/XGVela/wiki/July-6,-2021)
